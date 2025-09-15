@@ -74,8 +74,8 @@ Follow these instructions to get the project running.
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/nivas25/Eye_drowsiness_detection.git](https://github.com/nivas25/Eye_drowsiness_detection.git)
-cd Eye_drowsiness_detection
+git clone [https://github.com/pes1ug24am810/Eye_Drowsiness.git](https://github.com/pes1ug24am810/Eye_Drowsiness.git)
+cd Eye_Drowsiness
 ```
 
 ### 2. Set Up a Python Virtual Environment
@@ -134,7 +134,7 @@ Once the setup is complete, you can run the drowsiness detection script.
 A brief overview of the key files in this project:
 
 ```
-Eye_drowsiness_detection/
+Eye_Drowsiness/
 ├── detect_drowsiness.py              # Main script to run the application.
 ├── shape_predictor_68_face_landmarks.dat # Dlib's pre-trained landmark model.
 ├── alarm.wav                         # Audio file for the alarm sound.
